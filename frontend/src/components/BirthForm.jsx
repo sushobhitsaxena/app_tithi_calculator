@@ -1,5 +1,5 @@
 import { useState } from "react";
-import ResultCard from "./ResultCard";
+import ResultCard from "./temp";
 import { getPanchang } from "../services/api";
 
 function BirthForm() {
