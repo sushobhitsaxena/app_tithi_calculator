@@ -1,1 +1,0 @@
-# thithi_app
